@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="./banner.svg" alt="Karla Cantu — Computer Science, Data/ML/AI, Cybersecurity" width="100%">
+  <img src="./banner.svg" alt="Karla Cantu — Computer Science, IT, Networking, Cybersecurity" width="100%">
 </p>
 
 ### ABOUT
 
-Computer Science student at the **Universidad Autónoma de Nuevo León** (2022 – 2026), interested in **cybersecurity**.
+I hold a Bachelor’s degree in Computer Science and am currently pursuing an Associate’s degree in Cybersecurity.
 
 ### FOCUS
 
