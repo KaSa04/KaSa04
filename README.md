@@ -1,49 +1,63 @@
-# Hi, I'm Sara 👋
+<p align="center">
+  <img src="./banner.svg" alt="Karla Cantu — Computer Science, Data/ML/AI, Cybersecurity" width="100%">
+</p>
 
-Computer Science student at the **Universidad Autónoma de Nuevo León** (2022 – present), interested in **data science, machine learning and AI**, and increasingly in **cybersecurity**.
+### ABOUT
 
-I like building things people can actually *use and see*.
+Computer Science student at the **Universidad Autónoma de Nuevo León** (2022 – 2026), interested in **cybersecurity**.
 
-## 🔭 What I'm focused on
-- Data Science, ML and AI (Summer School at PIIT)
-- Cybersecurity and networking
-- Interactive web development with an educational focus
+### FOCUS
 
-## 🛠️ Tools & languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+```text
+> Data Science, ML and AI
+> Cybersecurity and networking
+> Interactive web development  (educational focus)
+```
 
-## 📂 Featured projects
+### KARLACANTU / STACK
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white" alt="C">
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL">
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React">
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
+</p>
+
+### PROJECTS
+
 | Project | What it is |
 |---|---|
 | [⚛️ Atomix](https://github.com/kasa04/atomix) | Chemistry hub: periodic table, electronegativity calculator and ionic bond simulator |
 | [🧪 Interactive Periodic Table](https://github.com/kasa04/interactive-periodic-table) | Explore all 118 elements with search, filters and detailed info |
 | [🚀 Newton-Raphson Calculator](https://github.com/kasa04/newton-raphson-calculator) | Numerical-analysis calculator with iteration table and interactive graph |
 
-## 🎓 Certifications
-- Fortinet Certified Associate / NSE 1 & 2 — Fortinet (2026)
-- Cybersecurity Fundamentals — IBM SkillsBuild (2026)
-- Introduction to Cybersecurity — Cisco Networking Academy (2026)
-- Python for Data Science — IBM (2025)
+### CERTIFICATIONS
 
-## 🌱 How I work
-Adaptable, resilient, and I enjoy working in a team.
+```text
+[2026]  Networking Devices and Initial Configuration   — Cisco
+[2026]  Networking Basics                              — Cisco
+[2026]  OpenShift Development I: Podman (DO188)        — Red Hat
+[2026]  Linux Fundamentals (RH104)                     — Red Hat
+[2026]  Cybersecurity Fundamentals                     — IBM SkillsBuild
+[2026]  Introduction to Cybersecurity                  — Cisco Networking Academy
+[2025]  Python for Data Science                        — IBM
+```
 
-## 🌎 Languages
-Spanish (native) · English (advanced conversational) · Chinese (HSK 2, learning)
+### LANGUAGES
 
-## 🎯 Outside of code
-I really like reading, especially novels, my personal favorites are: "Lord of the Mysteries", "Trash of the Count's Family" and "Debut or Die"
+```text
+Spanish   native
+English   advanced conversational
+Chinese   basic, learning
+```
 
-## 📫 Get in touch
-- 📧 **saracantu1104@gmail.com**
-- 💼 [LinkedIn](https://www.linkedin.com/in/karla-cantu-67075542a)
+### OUTSIDE OF CODE
+
+I really like reading, especially novels. My personal favorites are: *Lord of the Mysteries*, *Trash of the Count's Family* and *Debut or Die*.

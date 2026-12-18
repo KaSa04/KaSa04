@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 408" width="900" height="408" role="img" aria-label="Karla Cantu - Computer Science, Data/ML/AI, Cybersecurity">
+<defs>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#12203a" stroke-width="1" opacity=".55"/></pattern>
+<pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#0b1220"/><rect x="0" y="0" width="2.4" height="2.4" fill="#e8ecf4"/></pattern>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#3a4a6e" stop-opacity=".25"/><stop offset="1" stop-color="#3a4a6e" stop-opacity="0"/></radialGradient>
+<clipPath id="card"><rect x="8" y="8" width="884" height="392" rx="26"/></clipPath>
+</defs>
+<g clip-path="url(#card)"><rect x="8" y="8" width="884" height="392" fill="#070b16"/><rect x="8" y="8" width="884" height="392" fill="url(#grid)"/></g>
+<rect x="8.5" y="8.5" width="883" height="391" rx="26" fill="none" stroke="#1a2a4a" stroke-width="1.5"/>
+<text x="48" y="54" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono','Courier New',monospace" font-size="11" letter-spacing="2.2" fill="#7f8da9">KARLACANTU / LIVING IDENTITY</text>
+<text x="852" y="54" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono','Courier New',monospace" font-size="11" text-anchor="end" fill="#9aa6bd">@kasa04</text>
+<text x="48" y="122" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono','Courier New',monospace" font-size="11" letter-spacing="3" fill="#5b6b8c">HELLO, WORLD. I'M</text>
+<text x="48" y="205" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono','Courier New',monospace" font-size="82" font-weight="700" fill="url(#hatch)" stroke="#cfd6e6" stroke-width=".2">Karla</text>
+<text x="48" y="285" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono','Courier New',monospace" font-size="82" font-weight="700" fill="url(#hatch)" stroke="#cfd6e6" stroke-width=".2">Cantu</text>
+<text x="48" y="360" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono','Courier New',monospace" font-size="15" font-weight="700" fill="#f2f5fb">Computer Science · IT · Networking · Cybersecurity</text>
+<text x="48" y="332" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono','Courier New',monospace" font-size="11" fill="#7d8ba8">Python / C++ / Java / JavaScript / React</text>
+<text x="852" y="384" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono','Courier New',monospace" font-size="9" text-anchor="end" fill="#4a5875">github.com/kasa04</text>
+<defs>
+<linearGradient id="trail" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9db3d8" stop-opacity="0"/><stop offset="1" stop-color="#9db3d8" stop-opacity=".22"/></linearGradient>
+<linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9c8e2" stop-opacity="0"/><stop offset=".2" stop-color="#b9c8e2" stop-opacity=".85"/><stop offset=".8" stop-color="#b9c8e2" stop-opacity=".85"/><stop offset="1" stop-color="#b9c8e2" stop-opacity="0"/></linearGradient>
+<clipPath id="reveal"><rect x="-140" y="-50" width="0" height="100"><animate attributeName="width" values="0;280;280" keyTimes="0;.4;1" dur="9s" repeatCount="indefinite"/></rect></clipPath>
+</defs>
+<g transform="translate(586 205) scale(1.8)">
+<g clip-path="url(#reveal)" fill="#d3c7ae"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.88;.96;1" dur="9s" repeatCount="indefinite"/>
+<circle cx="-113.0" cy="-32.0" r="1.5"/>
+<circle cx="-116.3" cy="-28.0" r="1.5"/>
+<circle cx="-119.1" cy="-24.0" r="1.5"/>
+<circle cx="-121.5" cy="-20.0" r="1.5"/>
+<circle cx="-123.5" cy="-16.0" r="1.5"/>
+<circle cx="-125.0" cy="-12.0" r="1.5"/>
+<circle cx="-126.1" cy="-8.0" r="1.5"/>
+<circle cx="-126.8" cy="-4.0" r="1.5"/>
+<circle cx="-127.0" cy="0.0" r="1.5"/>
+<circle cx="-126.8" cy="4.0" r="1.5"/>
+<circle cx="-126.1" cy="8.0" r="1.5"/>
+<circle cx="-125.0" cy="12.0" r="1.5"/>
+<circle cx="-123.5" cy="16.0" r="1.5"/>
+<circle cx="-121.5" cy="20.0" r="1.5"/>
+<circle cx="-119.1" cy="24.0" r="1.5"/>
+<circle cx="-116.3" cy="28.0" r="1.5"/>
+<circle cx="-113.0" cy="32.0" r="1.5"/>
+<circle cx="-103.0" cy="-2.0" r="1.5"/>
+<circle cx="-99.5" cy="1.2" r="1.5"/>
+<circle cx="-96.1" cy="3.5" r="1.5"/>
+<circle cx="-92.6" cy="3.9" r="1.5"/>
+<circle cx="-89.2" cy="2.5" r="1.5"/>
+<circle cx="-85.7" cy="-0.3" r="1.5"/>
+<circle cx="-82.3" cy="-3.7" r="1.5"/>
+<circle cx="-78.8" cy="-6.5" r="1.5"/>
+<circle cx="-75.4" cy="-7.9" r="1.5"/>
+<circle cx="-71.9" cy="-7.5" r="1.5"/>
+<circle cx="-68.5" cy="-5.2" r="1.5"/>
+<circle cx="-65.0" cy="-2.0" r="1.5"/>
+<circle cx="-55.0" cy="-10.0" r="1.5"/>
+<circle cx="-51.2" cy="-10.0" r="1.5"/>
+<circle cx="-47.5" cy="-10.0" r="1.5"/>
+<circle cx="-43.8" cy="-10.0" r="1.5"/>
+<circle cx="-40.0" cy="-10.0" r="1.5"/>
+<circle cx="-36.2" cy="-10.0" r="1.5"/>
+<circle cx="-32.5" cy="-10.0" r="1.5"/>
+<circle cx="-28.8" cy="-10.0" r="1.5"/>
+<circle cx="-25.0" cy="-10.0" r="1.5"/>
+<circle cx="-15.0" cy="-8.0" r="1.5"/>
+<circle cx="-11.2" cy="-8.0" r="1.5"/>
+<circle cx="-7.5" cy="-8.0" r="1.5"/>
+<circle cx="-3.8" cy="-8.0" r="1.5"/>
+<circle cx="0.0" cy="-8.0" r="1.5"/>
+<circle cx="3.8" cy="-8.0" r="1.5"/>
+<circle cx="7.5" cy="-8.0" r="1.5"/>
+<circle cx="11.2" cy="-8.0" r="1.5"/>
+<circle cx="15.0" cy="-8.0" r="1.5"/>
+<circle cx="15.0" cy="-8.0" r="1.5"/>
+<circle cx="13.1" cy="-4.8" r="1.5"/>
+<circle cx="11.2" cy="-1.5" r="1.5"/>
+<circle cx="9.4" cy="1.8" r="1.5"/>
+<circle cx="7.5" cy="5.0" r="1.5"/>
+<circle cx="5.6" cy="8.2" r="1.5"/>
+<circle cx="3.8" cy="11.5" r="1.5"/>
+<circle cx="1.9" cy="14.8" r="1.5"/>
+<circle cx="0.0" cy="18.0" r="1.5"/>
+<circle cx="0.0" cy="18.0" r="1.5"/>
+<circle cx="-1.9" cy="14.8" r="1.5"/>
+<circle cx="-3.8" cy="11.5" r="1.5"/>
+<circle cx="-5.6" cy="8.2" r="1.5"/>
+<circle cx="-7.5" cy="5.0" r="1.5"/>
+<circle cx="-9.4" cy="1.8" r="1.5"/>
+<circle cx="-11.2" cy="-1.5" r="1.5"/>
+<circle cx="-13.1" cy="-4.8" r="1.5"/>
+<circle cx="-15.0" cy="-8.0" r="1.5"/>
+<circle cx="25.0" cy="-10.0" r="1.5"/>
+<circle cx="28.8" cy="-10.0" r="1.5"/>
+<circle cx="32.5" cy="-10.0" r="1.5"/>
+<circle cx="36.2" cy="-10.0" r="1.5"/>
+<circle cx="40.0" cy="-10.0" r="1.5"/>
+<circle cx="43.8" cy="-10.0" r="1.5"/>
+<circle cx="47.5" cy="-10.0" r="1.5"/>
+<circle cx="51.2" cy="-10.0" r="1.5"/>
+<circle cx="55.0" cy="-10.0" r="1.5"/>
+<circle cx="65.0" cy="-32.0" r="1.5"/>
+<circle cx="68.3" cy="-28.0" r="1.5"/>
+<circle cx="71.1" cy="-24.0" r="1.5"/>
+<circle cx="73.5" cy="-20.0" r="1.5"/>
+<circle cx="75.5" cy="-16.0" r="1.5"/>
+<circle cx="77.0" cy="-12.0" r="1.5"/>
+<circle cx="78.1" cy="-8.0" r="1.5"/>
+<circle cx="78.8" cy="-4.0" r="1.5"/>
+<circle cx="79.0" cy="0.0" r="1.5"/>
+<circle cx="78.8" cy="4.0" r="1.5"/>
+<circle cx="78.1" cy="8.0" r="1.5"/>
+<circle cx="77.0" cy="12.0" r="1.5"/>
+<circle cx="75.5" cy="16.0" r="1.5"/>
+<circle cx="73.5" cy="20.0" r="1.5"/>
+<circle cx="71.1" cy="24.0" r="1.5"/>
+<circle cx="68.3" cy="28.0" r="1.5"/>
+<circle cx="65.0" cy="32.0" r="1.5"/>
+<circle cx="89.0" cy="-2.0" r="1.5"/>
+<circle cx="92.5" cy="1.2" r="1.5"/>
+<circle cx="95.9" cy="3.5" r="1.5"/>
+<circle cx="99.4" cy="3.9" r="1.5"/>
+<circle cx="102.8" cy="2.5" r="1.5"/>
+<circle cx="106.3" cy="-0.3" r="1.5"/>
+<circle cx="109.7" cy="-3.7" r="1.5"/>
+<circle cx="113.2" cy="-6.5" r="1.5"/>
+<circle cx="116.6" cy="-7.9" r="1.5"/>
+<circle cx="120.1" cy="-7.5" r="1.5"/>
+<circle cx="123.5" cy="-5.2" r="1.5"/>
+<circle cx="127.0" cy="-2.0" r="1.5"/>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.03;.37;.4;1" dur="9s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="-140 0; 140 0; 140 0" keyTimes="0;.4;1" dur="9s" repeatCount="indefinite"/>
+<rect x="-30" y="-50" width="30" height="100" fill="url(#trail)"/>
+<rect x="-.6" y="-50" width="1.2" height="100" fill="url(#beam)"/>
+</g></g></svg>
