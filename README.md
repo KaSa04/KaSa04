@@ -14,7 +14,7 @@ Computer Science student at the **Universidad Autónoma de Nuevo León** (2022 �
 > Interactive web development  (educational focus)
 ```
 
-### KARLACANTU / STACK
+### STACK
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
